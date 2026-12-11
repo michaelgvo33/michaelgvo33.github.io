@@ -1,6 +1,8 @@
 # Michael Gouveia | Portfólio
 
-Olá! Sou o Michael, estudante de Análise e Desenvolvimento de Sistemas e estagiário na área de tecnologia. Meu foco é desenvolvimento web e design de interfaces, e este repositório guarda o meu portfólio: um site onde reúno os projetos que mais representam como eu penso e construo produtos digitais.
+Olá! Sou o Michael, estudante do 4º período de Análise e Desenvolvimento de Sistemas no SENAC e estagiário no PRODERJ. Meu foco é desenvolvimento web e design de interfaces, e este repositório guarda o meu portfólio: um site onde reúno os projetos que mais representam como eu penso e construo produtos digitais.
+
+No momento, estou disponível para **projetos freelance**: sites, landing pages, sistemas web e design de interfaces.
 
 Gosto de começar entendendo o objetivo de cada projeto, organizar bem as informações e só então partir para a interface e o código. Esse processo aparece em tudo que está aqui, dos protótipos no Figma às aplicações em JavaScript.
 
@@ -98,4 +100,4 @@ Depois é só abrir `http://localhost:3000`.
 
 ---
 
-Se quiser conversar sobre algum projeto ou oportunidade, me chame no [LinkedIn](https://www.linkedin.com/in/michael-gouveiia/).
+Tem um projeto em mente? Me chame no [LinkedIn](https://www.linkedin.com/in/michael-gouveiia/) e vamos conversar sobre como posso ajudar.
