@@ -19,7 +19,7 @@ Gosto de começar entendendo o objetivo de cada projeto, organizar bem as inform
 Loja de produtos orientais que desenvolvi como Projeto Integrador no SENAC, do banco de dados à interface. O projeto tem duas versões:
 
 - **[Mobile](https://github.com/michaelgvo33/umami-foods-mobile)**: app em React Native com Expo, API própria em Java com Spring Boot e banco MySQL. Tem cadastro e login com token, catálogo, carrinho, checkout com Pix ou cartão, acompanhamento de pedidos e um painel de administração. A API usa senhas com BCrypt, limite de tentativas de login e controle de acesso por perfil, e o projeto tem testes automatizados no app e na API.
-- **[Desktop](https://github.com/michaelgvo33/umami-foods)**: site em Angular e TypeScript, com catálogo, carrinho, login e área do cliente protegida, consumindo a API do projeto.
+- **[Desktop](https://github.com/michaelgvo33/umami-foods)**: site em Angular e TypeScript, com catálogo, carrinho, login e área do cliente protegida. Neste projeto, fiz o front-end; a API foi desenvolvida pelo professor da disciplina.
 
 <p><code>Java</code> <code>Spring Boot</code> <code>MySQL</code> <code>React Native</code> <code>Expo</code> <code>Angular</code> <code>TypeScript</code></p>
 
