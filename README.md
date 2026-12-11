@@ -1,6 +1,6 @@
 # Michael Gouveia | Portfólio
 
-Olá! Sou o Michael. Trabalho com desenvolvimento web e design de interfaces, e este repositório guarda o meu portfólio: um site onde reúno os projetos que mais representam como eu penso e construo produtos digitais.
+Olá! Sou o Michael, estudante de Análise e Desenvolvimento de Sistemas e estagiário na área de tecnologia. Meu foco é desenvolvimento web e design de interfaces, e este repositório guarda o meu portfólio: um site onde reúno os projetos que mais representam como eu penso e construo produtos digitais.
 
 Gosto de começar entendendo o objetivo de cada projeto, organizar bem as informações e só então partir para a interface e o código. Esse processo aparece em tudo que está aqui, dos protótipos no Figma às aplicações em JavaScript.
 
